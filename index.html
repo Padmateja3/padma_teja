@@ -1,249 +1,206 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Podugu Padma Teja — Full-Stack Developer & Software Engineer (Fresher), Hyderabad." />
-  <title>Podugu Padma Teja | Full-Stack Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <canvas id="bg"></canvas>
-  <div class="cursor-glow" id="cursor-glow"></div>
-  <div class="progress" id="progress"></div>
-
-  <!-- Navbar -->
-  <nav id="navbar">
-    <a href="#home" class="nav__brand"><span class="grad">Padma</span> Teja</a>
-    <ul class="nav__links" id="nav-links">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Journey</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact" class="btn btn--sm">Contact</a></li>
-    </ul>
-    <button class="nav__menu__btn" id="menu-btn" aria-label="Toggle menu"><i class="ri-menu-3-line"></i></button>
-  </nav>
-
-  <!-- Hero -->
-  <header class="section hero" id="home">
-    <div class="hero__content reveal">
-      <span class="chip"><i class="ri-flashlight-fill"></i> Open to work — Entry-level roles</span>
-      <h1>Hi, I'm <span class="grad">Podugu Padma Teja</span></h1>
-      <h2 class="typing"><span id="typed"></span><span class="caret"></span></h2>
-      <p class="lead">
-        Software Engineer (Fresher) with a strong foundation in Data Structures, OOP and full-stack web development.
-        I build responsive, scalable and performance-optimized applications with React.js, JavaScript, Python, Java and SQL.
-      </p>
-      <div class="hero__btns">
-        <a href="assets/Teja_Resume.pdf" target="_blank" class="btn"><i class="ri-download-2-line"></i> Download Resume</a>
-        <a href="#contact" class="btn btn--ghost"><i class="ri-send-plane-fill"></i> Hire Me</a>
-      </div>
-      <div class="social">
-        <a href="https://www.linkedin.com/in/padma-teja-podugu-958476348" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
-        <a href="https://github.com/Padmateja3" target="_blank" rel="noopener" aria-label="GitHub"><i class="ri-github-fill"></i></a>
-        <a href="https://wa.me/917013544848" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ri-whatsapp-fill"></i></a>
-        <a href="mailto:padmateja333@gmail.com" aria-label="Email"><i class="ri-mail-fill"></i></a>
-      </div>
-    </div>
-
-    <div class="hero__visual reveal">
-      <div class="tilt" data-tilt-max="14">
-        <div class="avatar">
-          <div class="avatar__ring"></div>
-          <img src="teja.jpg" alt="Podugu Padma Teja" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" />
-          <div class="avatar__fallback">PT</div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Portfolio | Podugu Padma Teja</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <div class="nav__bar">
+        <a href="#"><span class="logo nav__logo">Padma</span> Teja</a>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-3-line"></i>
         </div>
       </div>
-    </div>
-  </header>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="btn">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn__large">Contact</a>
+    </nav>
 
-  <!-- About -->
-  <section class="section" id="about">
-    <h2 class="section__header reveal"><span>01.</span> About Me</h2>
-    <div class="about reveal">
-      <div class="glass spot about__text">
-        <p>
-          I'm a Full-Stack Developer who enjoys turning ideas into clean, fast and user-friendly products.
-          I've built projects spanning machine learning, e-commerce and web development, designed RESTful API integrations,
-          and completed a Salesforce Developer virtual internship working with Apex and Lightning Web Components.
+    <!-- Hero -->
+    <header class="section__container header__container" id="home">
+      <div class="header__image">
+        <div class="glow-border">
+          <img src="teja.jpg" alt="Teja" />
+        </div>
+      </div>
+      <div class="header__content">
+        <div>
+          <h1>Podugu Padma Teja<br />Software Test Engineer</h1>
+        </div>
+        <p class="section__description">
+          Detail-Oriented Software Test Engineer with 1 year of experience in Manual and Automation Testing of web applications. Proficient in
+          requirement analysis, test case design, test execution, defect tracking, and test summary reporting. Skilled in using Selenium WebDriver with
+          Java and TestNG for automating test scenarios and improving testing efficiency. Demonstrates strong knowledge of SDLC, STLC, and defect life
+          cycle with a proven ability to deliver high-quality, bug-free software solutions.
         </p>
-        <p>
-          I'm a fast learner with solid problem-solving skills, and I'm looking for an entry-level
-          <b>Software Developer / Software Engineer / Frontend Developer</b> role where I can contribute from day one.
+        <div class="header__btn">
+          <!-- Updated Download Resume Button -->
+          <a href="https://flowcv.com/resume/1bte04fscksw" id="resumeBtn" class="btn">Download Resume</a>
+          <a href="#contact" class="btn">Hire Me</a>
+        </div>
+        <div class="social__icons">
+          <a href="https://www.linkedin.com/in/padma-teja-podugu-958476348" target="_blank"><i class="ri-linkedin-fill"></i></a>
+          <a href="https://github.com/Padmateja3" target="_blank"><i class="ri-github-fill"></i></a>
+          <a href="https://wa.me/917013544848" target="_blank"><i class="ri-whatsapp-fill"></i></a>
+          <a href="mailto:padmateja1127@gmail.com"><i class="ri-mail-fill"></i></a>
+        </div>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section class="section__container about__container" id="about">
+      <div class="about__content">
+        <h2 class="section__header">About Me</h2>
+        <p class="section__description">
+          I’m Podugu Padma Teja, a detail-oriented Software Test Engineer with a strong foundation in manual and automation testing. 
+          With hands-on experience in testing web applications, I specialize in designing effective test cases, executing test scenarios, and identifying critical bugs to ensure high-quality software delivery. My approach is rooted in understanding user behavior and business requirements, which helps me uncover issues that truly matter.
+          <br><br>
+          I’m well-versed in SDLC and STLC processes, and I’ve worked with tools like Selenium WebDriver, TestNG, Jira, and GitHub. 
+          I enjoy collaborating with cross-functional teams in Agile environments, contributing to both the technical and strategic aspects of quality assurance. My goal is to make software not just functional, but reliable and user-friendly.
+          <br><br>
+          Beyond testing, I’m passionate about continuous learning and staying updated with the latest trends in QA and automation. Whether it’s refining test strategies or exploring new tools, I’m always eager to grow and help teams deliver better products.
         </p>
-        <div class="stats">
-          <div><h3 data-count="3">0</h3><span>Projects</span></div>
-          <div><h3 data-count="25" data-suffix="%">0</h3><span>Faster page load</span></div>
-          <div><h3 data-count="20" data-suffix="%">0</h3><span>Model accuracy gain</span></div>
-          <div><h3 data-count="2">0</h3><span>Superbadges</span></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section__container" id="experience">
+      <h2 class="section__header">Experience</h2>
+      <div class="service__grid">
+        <!-- Card 1 -->
+        <div class="service__card">
+          <h4>Quality Associate Analyst</h4>
+          <p><b>BMS Infosolution Pvt. Ltd</b> — Hyderabad</p>
+          <p><i><b>Tools & Technologies:</b> Manual Testing, Selenium (Basic), TestNG, JIRA, Agile, MS Excel, MS Word</i></p>
+          <ul>
+            <p>Involved in requirement analysis, test case design & execution.
+              Performed Functional, Regression, Integration, and UAT testing.
+              Defect reporting & tracking using JIRA.
+              Collaborated with developers to ensure timely bug fixes and quality delivery.
+            </p>
+          </ul>
+        </div>
+        <!-- Card 2 -->
+        <div class="service__card">
+          <h4>Projects Worked On</h4>
+          <ul>
+            <b>Macy’s Checkout Project</b>
+            <p>Performed web application testing for an E-Commerce Website, ensuring smooth functionality and better user experience.
+              Involved in requirement analysis, test case design & execution, defect reporting, and preparing test summary reports.
+              Proficient in Manual Testing with experience in Functional, Regression, Integration, Smoke, and UAT testing.
+              Collaborated with development teams to identify, analyze, and resolve defects effectively. Good knowledge of SDLC, STLC, defect life cycle,
+              and Agile methodology.
+            </p>
+          </ul>
         </div>
       </div>
-      <div class="cube-wrap">
-        <div class="cube" id="cube">
-          <div class="face front">React</div>
-          <div class="face back">Python</div>
-          <div class="face right">Java</div>
-          <div class="face left">SQL</div>
-          <div class="face top">JS</div>
-          <div class="face bottom">Git</div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section__container portfolio__container" id="projects">
+      <h2 class="section__header">Projects</h2>
+      <div class="portfolio__grid">
+        <!-- Project 1 -->
+        <div class="portfolio__card">
+          <h3>🛒 Macy’s Checkout Testing (Manual)</h3>
+          <p>
+            <b>Tools:</b> JIRA, MySQL, MS Excel, Agile<br>
+            <b>Tasks:</b><br>
+            ✅ Designed test scenarios and test cases for checkout workflows, covering positive, negative and boundary conditions.<br>
+            💳 Executed tests for payments, tax calculation, coupons and shipping across web and mobile platforms.<br>
+            🐞 Logged and tracked defects in JIRA with steps to reproduce, severity and priority; performed regression testing after fixes.<br>
+            📋 Validated order and transaction data using MySQL, and prepared test documentation and status reports.
+          </p>
+          <a href="https://github.com/Padmateja3/Macy-s-Checkout-Project" target="_blank" class="btn">View Project</a>
         </div>
-        <p class="hint">Drag / hover the cube</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills -->
-  <section class="section" id="skills">
-    <h2 class="section__header reveal"><span>02.</span> Technical Skills</h2>
-    <div class="grid skills">
-      <div class="glass spot card tilt reveal"><i class="ri-code-s-slash-line"></i><h4>Languages</h4>
-        <div class="tags"><span>JavaScript</span><span>Python</span><span>Java</span><span>SQL</span><span>HTML</span><span>CSS</span></div></div>
-      <div class="glass spot card tilt reveal"><i class="ri-layout-masonry-line"></i><h4>Frontend</h4>
-        <div class="tags"><span>React.js</span><span>Bootstrap</span><span>DOM Manipulation</span><span>Responsive Design</span></div></div>
-      <div class="glass spot card tilt reveal"><i class="ri-server-line"></i><h4>Backend &amp; APIs</h4>
-        <div class="tags"><span>RESTful APIs</span><span>OOP</span><span>SQL Database</span></div></div>
-      <div class="glass spot card tilt reveal"><i class="ri-tools-line"></i><h4>Tools &amp; Platforms</h4>
-        <div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Eclipse</span><span>Salesforce (Apex, LWC)</span></div></div>
-      <div class="glass spot card tilt reveal"><i class="ri-node-tree"></i><h4>Core Concepts</h4>
-        <div class="tags"><span>Data Structures &amp; Algorithms</span><span>OOP</span><span>Agile / SDLC</span></div></div>
-      <div class="glass spot card tilt reveal"><i class="ri-team-line"></i><h4>Strengths</h4>
-        <div class="tags"><span>Fast Learner</span><span>Problem Solving</span><span>Teamwork</span><span>Ownership</span><span>Communication</span><span>Attention to Detail</span></div></div>
-    </div>
-  </section>
-
-  <!-- Journey -->
-  <section class="section" id="experience">
-    <h2 class="section__header reveal"><span>03.</span> Internship, Education &amp; Certifications</h2>
-    <div class="two-col">
-      <div>
-        <h3 class="sub reveal"><i class="ri-briefcase-4-line"></i> Experience</h3>
-        <div class="timeline">
-          <div class="t-item reveal glass spot">
-            <span class="date">Virtual Internship</span>
-            <h4>Salesforce Developer</h4>
-            <ul>
-              <li>Developed on Salesforce CRM using Apex and Lightning Web Components (LWC)</li>
-              <li>Automated business workflows with process automation</li>
-              <li>Performed API integrations to streamline operations</li>
-              <li>Earned <b>Apex Specialist</b> &amp; <b>Process Automation Specialist</b> Superbadges</li>
-            </ul>
-          </div>
+        <!-- Project 2 -->
+        <div class="portfolio__card">
+          <h3>E-Commerce Website – OpenCart Demo</h3>
+          <p>
+            <b>Project Scope</b>: Manually tested OpenCart demo site to check basic shopping and checkout features.<br>
+            <b>Key Responsibilities:</b><br>
+            🛍️ Checked cart functions like adding, updating, and removing products.<br>
+            💳 Tested payment and order confirmation steps.<br>
+            🔁 Did functional and regression testing.<br>
+            🐛 Reported bugs using Jira.<br>
+            📄 Wrote simple test cases and results.<br>
+            <b>Outcome</b>: Helped ensure the site worked smoothly and found issues before release.
+          </p>
+          <a href="https://github.com/Padmateja3/Ecommerce-Manual-Testing-Project" target="_blank" class="btn">View Project</a>
         </div>
-
-        <h3 class="sub reveal"><i class="ri-award-line"></i> Certifications</h3>
-        <div class="timeline">
-          <div class="t-item reveal glass spot"><h4>Artificial Intelligence — Google</h4></div>
-          <div class="t-item reveal glass spot"><h4>Cybersecurity Virtual Internship</h4></div>
-          <div class="t-item reveal glass spot"><h4>Google Android Developer Virtual Internship</h4></div>
+        <!-- Project 3 -->
+        <div class="portfolio__card">
+          <h3>🤖 E-Commerce Test Automation Framework</h3>
+          <p>
+            <b>Tools:</b> Playwright, JavaScript<br>
+            <b>Tasks:</b><br>
+            🧩 Built a reusable UI automation framework using the Page Object Model to improve test maintainability.<br>
+            ✅ Automated positive and negative scenarios for Login, Product Listing, Cart and Checkout modules.<br>
+            🌐 Used test hooks, custom fixtures and JSON test data; ran tests on Chromium, Firefox and WebKit.<br>
+            📊 Added HTML reports, screenshots, videos and traces to support debugging.
+          </p>
+          <a href="https://github.com/Padmateja3" target="_blank" class="btn">View GitHub</a>
         </div>
       </div>
+    </section>
 
-      <div>
-        <h3 class="sub reveal"><i class="ri-graduation-cap-line"></i> Education</h3>
-        <div class="timeline">
-          <div class="t-item reveal glass spot">
-            <span class="date">2020 – 2024</span>
-            <h4>B.Tech, Computer Science &amp; Engineering</h4>
-            <p>Avanthi Institute of Engineering and Technology, Vizianagaram</p>
-            <span class="pill">CGPA 8.0</span>
-          </div>
-          <div class="t-item reveal glass spot">
-            <span class="date">2018 – 2020</span>
-            <h4>Higher Secondary Certificate (MPC)</h4>
-            <p>Narayana Junior College, Visakhapatnam</p>
-            <span class="pill">CGPA 9.57</span>
-          </div>
-          <div class="t-item reveal glass spot">
-            <span class="date">2017 – 2018</span>
-            <h4>Secondary School Certificate (SSC)</h4>
-            <p>Bhaskar English Medium School, Parvathipuram</p>
-            <span class="pill">CGPA 10.0</span>
-          </div>
-        </div>
+    <!-- Skills -->
+    <section class="section__container" id="skills">
+      <h2 class="section__header">Skills</h2>
+      <div class="service__grid">
+        <div class="service__card"><b>Programming languages</b><br>Java, Python.</div>
+        <div class="service__card"><b>Manual Testing</b><br>SDLC & STLC, Test Case Design, Smoke & Sanity Testing, Functional & Regression Testing, 
+          <br>Defect Life Cycle, Bug Severity & Priority, Test Summary Reports</div>
+        <div class="service__card"><b>Automation Testing</b><br>Basics of Selenium WebDriver with Java, TestNG Framework, WebDriverWait, Maven</div>
+        <div class="service__card"><b>Tools & Platform</b><br>Jira, Git, GitHub, Eclipse</div>
+        <div class="service__card"><b>Office Tools</b><br>Microsoft Excel, Microsoft Word, PowerPoint, Basics of Computers.</div>
+        <div class="service__card"><b>Soft Skills</b><br>Team Collaboration, Creative Thinking, Communication, Problem-Solving, Time Management.</div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Projects -->
-  <section class="section" id="projects">
-    <h2 class="section__header reveal"><span>04.</span> Featured Projects</h2>
-    <div class="grid projects">
-      <article class="glass spot card tilt reveal" data-tilt-max="10">
-        <div class="card__icon"><i class="ri-shopping-cart-2-line"></i></div>
-        <h3>E-Commerce Web Application</h3>
-        <p class="stack">React.js · JavaScript · REST APIs</p>
-        <ul>
-          <li>Responsive full-stack store with product listing, cart and checkout</li>
-          <li>Integrated REST APIs to dynamically fetch and render product data</li>
-          <li>Reusable component-based UI for better maintainability</li>
-          <li>Cut page load time by ~25%; cross-browser &amp; mobile ready</li>
-        </ul>
-        <a class="btn btn--sm" href="https://github.com/Padmateja3/E-commerce-website" target="_blank" rel="noopener"><i class="ri-github-fill"></i> View Project</a>
-      </article>
-
-      <article class="glass spot card tilt reveal" data-tilt-max="10">
-        <div class="card__icon"><i class="ri-line-chart-line"></i></div>
-        <h3>Power Bill Prediction (ML)</h3>
-        <p class="stack">Python · SQL · Linear Regression · Random Forest</p>
-        <ul>
-          <li>Predicts electricity consumption with Linear Regression &amp; Random Forest</li>
-          <li>Data preprocessing, feature engineering and model evaluation</li>
-          <li>Hyperparameter tuning improved accuracy by ~20%</li>
-        </ul>
-        <a class="btn btn--sm" href="https://github.com/Padmateja3/PowerBillPrediction" target="_blank" rel="noopener"><i class="ri-github-fill"></i> View Project</a>
-      </article>
-
-      <article class="glass spot card tilt reveal" data-tilt-max="10">
-        <div class="card__icon"><i class="ri-restaurant-2-line"></i></div>
-        <h3>Restaurant Web Application</h3>
-        <p class="stack">HTML · CSS · JavaScript</p>
-        <ul>
-          <li>Responsive food-ordering site with dynamic menu display</li>
-          <li>DOM manipulation for content rendering and filtering</li>
-          <li>Mobile-first layouts using Flexbox &amp; Grid</li>
-        </ul>
-        <a class="btn btn--sm" href="https://github.com/Padmateja3" target="_blank" rel="noopener"><i class="ri-github-fill"></i> View on GitHub</a>
-      </article>
-
-      <article class="glass spot card tilt reveal" data-tilt-max="10">
-        <div class="card__icon"><i class="ri-keyboard-box-line"></i></div>
-        <h3>Keyboard Warrior — Typing Game</h3>
-        <p class="stack">JavaScript · HTML · CSS</p>
-        <ul>
-          <li>Browser-based typing game to improve speed and accuracy</li>
-          <li>Real-time scoring with smooth animations</li>
-        </ul>
-        <a class="btn btn--sm" href="https://github.com/Padmateja3/KeyBoardWarrior" target="_blank" rel="noopener"><i class="ri-github-fill"></i> View Repo</a>
-      </article>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section class="section" id="contact">
-    <h2 class="section__header reveal"><span>05.</span> Let's Work Together</h2>
-    <div class="glass spot contact reveal">
-      <p class="lead">I'm actively looking for entry-level Software Developer / Frontend roles. Let's talk!</p>
-      <div class="contact__grid">
-        <a href="mailto:padmateja333@gmail.com"><i class="ri-mail-fill"></i><span>padmateja333@gmail.com</span></a>
-        <a href="https://wa.me/917013544848" target="_blank" rel="noopener"><i class="ri-whatsapp-fill"></i><span>+91 70135 44848</span></a>
-        <a href="#contact"><i class="ri-map-pin-2-fill"></i><span>Hyderabad, Telangana, India</span></a>
+    <!-- Contact -->
+    <section class="section__container contact__container" id="contact">
+      <h2 class="section__header">Contact Me</h2>
+      <p>Email: <b>padmateja1127@gmail.com</b></p>
+      <p>Phone / WhatsApp: <b>+91 7013544848</b></p>
+      <p>Location: <b>Hyderabad, India</b></p>
+      <div class="contact__socials">
+        <a href="mailto:padmateja1127@gmail.com"><i class="ri-mail-fill"></i></a>
+        <a href="https://wa.me/917013544848" target="_blank"><i class="ri-whatsapp-fill"></i></a>
       </div>
-      <div class="social center">
-        <a href="mailto:padmateja333@gmail.com" aria-label="Email"><i class="ri-mail-fill"></i></a>
-        <a href="https://wa.me/917013544848" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ri-whatsapp-fill"></i></a>
-        <a href="https://github.com/Padmateja3" target="_blank" rel="noopener" aria-label="GitHub"><i class="ri-github-fill"></i></a>
-        <a href="https://www.linkedin.com/in/padma-teja-podugu-958476348" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <footer class="footer">© 2026 Podugu Padma Teja — All Rights Reserved</footer>
+    <footer class="footer">© 2025 Podugu Padma Teja — All Rights Reserved</footer>
 
-  <script src="script.js"></script>
-</body>
+    <!-- Scroll Animations -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="main.js"></script>
+
+    <!-- Force Resume Download -->
+    <script>
+      document.getElementById("resumeBtn").addEventListener("click", function(event) {
+        event.preventDefault();
+        const link = document.createElement("a");
+        link.href = "https://flowcv.com/resume/1bte04fscksw";
+        link.setAttribute("download", "Padma_Teja_Resume.pdf");
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      });
+    </script>
+  </body>
 </html>
