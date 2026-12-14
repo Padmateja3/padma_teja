@@ -59,7 +59,6 @@ updatePagePosition();
 const roles = [
   "Software Developer",
   "Software Test Engineer",
-  "React.js Developer",
   "Playwright Automation Tester"
 ];
 
